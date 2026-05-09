@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ca">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>El Rescat de Bimba</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <canvas id="game" aria-label="El Rescat de Bimba"></canvas>
+
+    <section id="overlay" class="overlay">
+      <div id="panel" class="panel"></div>
+    </section>
+
+    <div id="hud" class="hud" hidden>
+      <div>Vides: <span id="lives">5</span></div>
+      <div>Objectiu: <span id="bossHp">12</span></div>
+      <div>Clau: <span id="keyState">No</span></div>
+      <div id="hint">Fletxes/WAS per moure. D per pegar o fer servir objectes.</div>
+    </div>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
